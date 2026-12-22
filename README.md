@@ -35,6 +35,25 @@ Antes de calcular ningún KPI, revisé los datos: **13 tipos de incidencia y 152
 
 La limpieza está hecha con vistas SQL, así que los datos originales no se modifican.
 
+## ¿Y si la IA hubiera hecho más?
+
+El proyecto lo hice con la IA como tutora: me explicaba cada paso y yo escribía las consultas y montaba el dashboard. Al terminar me pregunté qué habría pasado si le hubiera dejado hacer más, así que le pedí su propia versión con los mismos datos limpios.
+
+![Versión hecha con IA](version_ia.png)
+
+[Ver el vídeo de la versión con IA](version_ia.mp4)
+
+| | Mi versión | Versión con IA |
+|---|---|---|
+| Herramientas | SQL y Power BI | HTML y D3, con los datos de mis vistas SQL |
+| Pregunta | ¿Qué canal rinde más? | ¿Qué campañas ganan dinero y cuáles lo pierden? |
+| Conclusión | Google Ads tiene el mejor ROAS de los canales de pago | El 61 % de la inversión de pago fue a campañas que pierden dinero |
+| Interacción | Filtro por canal | Margen ajustable y simulador de presupuesto |
+
+La conclusión de la versión con IA **supone un margen del 40 %**, que no sale de los datos.
+
+**Lo que me llevo:** la IA ejecuta mucho más rápido, pero hay que revisarla. Durante el proyecto me propuso un ROAS global de 6,42 que engañaba, porque incluía ventas sin publicidad; el de los canales de pago es 3,27. Y el simulador salió de una pregunta mía: ¿el siguiente euro rinde igual que el primero?
+
 ## Limitaciones
 
 - Cada venta se atribuye a una sola campaña, por lo que se puede infravalorar a los canales de notoriedad, como TikTok o Influencers.
@@ -48,6 +67,7 @@ La limpieza está hecha con vistas SQL, así que los datos originales no se modi
 | `analisis_sabores_noroeste.sql` | Auditoría, vistas limpias y consultas de negocio |
 | `sabores_noroeste.db` | Base de datos original, con los errores (SQLite) |
 | `sabores_noroeste.pbix` | Dashboard de Power BI |
+| `version_ia.png` y `version_ia.mp4` | Imagen y vídeo de la versión hecha con IA |
 
 **Para reproducirlo:** abre `sabores_noroeste.db` con DB Browser for SQLite y ejecuta el script completo. El `.pbix` se abre con Power BI Desktop.
 
