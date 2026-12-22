@@ -37,7 +37,7 @@ La limpieza está hecha con vistas SQL, así que los datos originales no se modi
 
 ## ¿Y si la IA hubiera hecho más?
 
-El proyecto lo hice con la IA como tutora: me explicaba cada paso y yo escribía las consultas y montaba el dashboard. Al terminar me pregunté qué habría pasado si le hubiera dejado hacer más, así que le pedí su propia versión con los mismos datos limpios.
+El proyecto lo hice con la IA como tutora: me explicaba cada paso y me ayudaba con las consultas más difíciles, y yo escribía el resto y montaba el dashboard. Al terminar me pregunté qué habría pasado si le hubiera dejado hacer más, así que le pedí su propia versión con los mismos datos limpios.
 
 ![Versión hecha con IA](version_ia.png)
 
